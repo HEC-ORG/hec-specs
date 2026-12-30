@@ -1,0 +1,10 @@
+{
+  "proyecto": "canto",
+  "issue": 1,
+  "slug": "monorepo-pnpm-turborepo",
+  "titulo": "Monorepo pnpm + Turborepo con TypeScript estricto y ESLint/Prettier",
+  "issue_url": "https://github.com/HEC-ORG/canto/issues/1",
+  "creada": "2026-12-30",
+  "areas": ["infra"],
+  "archivada": false
+}
