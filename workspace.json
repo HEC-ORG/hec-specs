@@ -1,0 +1,10 @@
+{
+  "org": "HEC-ORG",
+  "proyectos": {
+    "canto": {
+      "descripcion": "App de gestión de acordes para el equipo de alabanza",
+      "repos": ["canto"],
+      "issues_repo": "canto"
+    }
+  }
+}

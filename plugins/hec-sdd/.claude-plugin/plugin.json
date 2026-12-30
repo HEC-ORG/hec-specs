@@ -1,0 +1,7 @@
+{
+  "name": "hec-sdd",
+  "version": "0.1.0",
+  "description": "Flujo spec-driven de HEC: specs en hec-specs (merge = aprobación), build con checkpoints en el repo de código, verificación por criterio de aceptación.",
+  "author": { "name": "HEC-ORG" },
+  "keywords": ["spec-driven", "sdd", "hec"]
+}

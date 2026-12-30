@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "hec",
+  "description": "Herramientas de desarrollo de HEC",
+  "owner": { "name": "HEC-ORG" },
+  "plugins": [
+    {
+      "name": "hec-sdd",
+      "source": "./plugins/hec-sdd",
+      "description": "Flujo spec-driven de HEC: /spec, /build, /verify y /estado sobre el repo hec-specs."
+    }
+  ]
+}

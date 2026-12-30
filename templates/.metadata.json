@@ -1,0 +1,10 @@
+{
+  "proyecto": "{{PROYECTO}}",
+  "issue": {{N}},
+  "slug": "{{SLUG}}",
+  "titulo": "{{TITULO}}",
+  "issue_url": "{{ISSUE_URL}}",
+  "creada": "{{FECHA}}",
+  "areas": [],
+  "archivada": false
+}
